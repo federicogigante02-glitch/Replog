@@ -1,12 +1,9 @@
 ```javascript
-const CACHE_NAME = 'replog-v7';
+const CACHE_NAME = 'replog-v8';
 const ASSETS = [
   './',
   './index.html',
-  './manifest.webmanifest',
-  './icon-180-1.png',
-  './icon-192-1.png',
-  './icon-512.png'
+  './manifest.webmanifest'
 ];
 
 self.addEventListener('install', event => {
@@ -37,4 +34,3 @@ self.addEventListener('fetch', event => {
 });
 ```
 
----
